@@ -1,0 +1,9 @@
+name: Teamwork
+max_steps: 7
+start: 1,1
+#######
+#..B..#
+#.#####
+#b#####
+#..CcE#
+#######
